@@ -1,0 +1,115 @@
+# id | English | Hindi     == starts a section. The first line of a numbered section is the rank call, the second is the title.
+== hook
+h1 | Frieren! Jujutsu Kaisen! Re:Zero! Every best anime list this year is full of the same giants, and they're all on season two, three, or four. | इस साल की हर best anime list में बस season two, season three और season four भरे पड़े हैं।
+h2 | But everything you just saw? Brand new! Ten shows, zero sequels, and every single one starts at episode one. | इस list में एक भी नहीं। दस बिल्कुल नए anime, और हर एक episode one से शुरू होता है।
+h3 | No homework. No filler guide. No, trust me, it gets good after forty episodes. You can start any of these tonight. | न कोई पुराना season देखना है, न कोई filler list। इनमें से कोई भी आप आज रात शुरू कर सकते हो।
+h4 | Two of them were written by the same person. And the one with the highest score? It didn't even make the top three! | और इनमें से दो को, एक ही इंसान ने लिखा है।
+h5 | These are the ten best new anime of 2026, ranked. And stay for the bonus, because it's so new, you won't find it on any list. Let's go! | ये हैं दो हज़ार छब्बीस के दस सबसे अच्छे नए anime। और आख़िर तक रुकना, क्योंकि bonus वाला इन सबसे भी नया है।
+== 10
+a0 | Number ten. | Number ten.
+a1 | Fool Night. | Fool Night।
+a2 | The sun has been gone for a hundred years. The plants are dead, and the air is running out. | सौ साल से सूरज नहीं निकला है। पेड़-पौधे मर चुके हैं, और हवा ख़त्म हो रही है।
+a3 | So people are paid to become plants. You get a lot of money, and two years to live. Then you grow roots, and you make oxygen for everyone else. | तो लोगों को पौधा बनने के पैसे मिलते हैं। आपको मिलता है ढेर सारा पैसा, और जीने के लिए दो साल। फिर आपकी जड़ें निकल आती हैं, और आप बाक़ी सबके लिए oxygen बनाते हो।
+a4 | Toshiro has nothing left to lose, so he signs up. And then something strange happens. He can hear them. All the people who already turned. | तोशिरो के पास खोने को कुछ नहीं बचा, तो वो हाँ कर देता है। और फिर कुछ अजीब होता है। उसे उनकी आवाज़ें सुनाई देने लगती हैं। वो सब लोग, जो पहले ही पौधे बन चुके हैं।
+a5 | From there it turns into a detective story, where the witnesses are plants. | और यहाँ से ये एक detective story बन जाती है, जिसमें गवाह, पौधे हैं।
+a6 | It's the first time the studios Sunrise and Shaft have worked together, and within a week it was number one on Netflix in Japan. | Sunrise और Shaft, इन दोनों studios ने पहली बार साथ काम किया है। और एक हफ़्ते के अंदर, ये Japan में Netflix पर number one था।
+a7 | All twelve episodes came out on the same day, so you can finish it this weekend. It's dark, though. This one is for adults. | सारे बारह episode एक ही दिन आए थे, तो आप इसे इसी weekend ख़त्म कर सकते हो। लेकिन ये काफ़ी dark है। ये बड़ों के लिए है।
+== 9
+b0 | Number nine. | Number nine.
+b1 | Love Through a Prism. | Love Through a Prism।
+b2 | London, the early nineteen hundreds. A Japanese girl called Lili arrives to study painting. And her parents gave her a deal. Be the best in the school within six months, or come home. | London, क़रीब सौ साल पहले। लिली नाम की एक जापानी लड़की painting सीखने आती है। और उसके माँ-बाप की एक शर्त है। छह महीने में school में सबसे आगे निकलो, या घर लौट आओ।
+b3 | The problem is Kit Church. He's rich, he's cold, and he paints better than anybody she's ever met. | मुश्किल ये है, कि वहाँ Kit Church है। अमीर है, रूखा है, और ऐसी painting करता है, जैसी लिली ने आज तक नहीं देखी।
+b4 | You can guess where that goes. But it takes its time, and it never forgets that she came here to paint, not to fall in love. | आगे क्या होगा, आप समझ ही गए होंगे। लेकिन कहानी जल्दी नहीं करती, और कभी नहीं भूलती, कि लिली यहाँ painting करने आई थी, प्यार करने नहीं।
+b5 | It comes from Yoko Kamio, who created Boys Over Flowers. And it isn't based on a manga. She made it straight for the screen. | इसे Yoko Kamio ने लिखा है, जिन्होंने Boys Over Flowers बनाया था। और ये किसी manga पर नहीं बना। उन्होंने इसे सीधे screen के लिए लिखा।
+b6 | Wit Studio animated all twenty episodes, and half of them look like something you'd hang on a wall. | Wit Studio ने इसके बीसों episode बनाए हैं, और आधे तो ऐसे लगते हैं, जैसे दीवार पर टाँग दो।
+b7 | It has one of the highest scores of the year, and fewer viewers than anything else on this list. So go and fix that. | इसका score साल के सबसे ऊँचे scores में से एक है, और इस list में सबसे कम लोगों ने इसी को देखा है। तो जाओ, और इसे बदल दो।
+== 8
+c0 | Number eight. | Number eight.
+c1 | Daemons of the Shadow Realm. | Daemons of the Shadow Realm।
+c2 | If you've ever loved Fullmetal Alchemist, stop everything. This is the new story from the same creator, Hiromu Arakawa. | अगर आपको Fullmetal Alchemist कभी भी पसंद आया है, तो सब छोड़ दो। ये उसी की creator, Hiromu Arakawa की नई कहानी है।
+c3 | Yuru is a young hunter in a tiny village, cut off from everyone. Then one day the village is attacked, and it turns out that nothing he was told about the world is true. | यूरू एक छोटे से गाँव में शिकारी है, जो बाक़ी दुनिया से कटा हुआ है। फिर एक दिन गाँव पर हमला होता है, और पता चलता है, कि उसे दुनिया के बारे में जो भी बताया गया था, सब झूठ था।
+c4 | In this story, monsters come in pairs. They're called Daemons. And if you become their master, they'll fight for you. | इस कहानी में राक्षस जोड़ी में आते हैं। इन्हें Daemons कहते हैं। और अगर आप उनके मालिक बन गए, तो वो आपके लिए लड़ेंगे।
+c5 | The studio is Bones Film, from the same family that animated Fullmetal Alchemist. So yes, the fights are as good as you're hoping. | इसे बनाया है Bones Film ने, उसी घर से, जिसने Fullmetal Alchemist को animate किया था। तो हाँ, fights उतनी ही अच्छी हैं, जितनी आप सोच रहे हो।
+c6 | And you never know who's lying. You learn the truth at exactly the same speed as Yuru does, and it keeps changing. | और आपको कभी पता नहीं चलता, कि झूठ कौन बोल रहा है। आपको सच उतनी ही देर में पता चलता है, जितनी देर में यूरू को। और वो सच बदलता रहता है।
+c7 | Twenty-four episodes are out, and a second season is already on the way. | चौबीस episode आ चुके हैं, और दूसरा season भी बन रहा है।
+== 7
+d0 | Number seven. | Number seven.
+d1 | Nippon Sangoku. | निप्पोन सांगोकू।
+d2 | It's a hundred years after everything fell apart. Japan has lost nine out of every ten people, and split into three kingdoms. | सब कुछ बर्बाद हुए सौ साल बीत चुके हैं। Japan ने हर दस में से नौ लोग खो दिए, और वो तीन राज्यों में बँट गया है।
+d3 | Aoteru isn't a fighter. He's a careful guy from the countryside, who has read a lot of books. And he decides to put the whole country back together. | आओतेरु कोई लड़ाका नहीं है। गाँव का एक सोच-समझकर चलने वाला लड़का है, जिसने बहुत सारी किताबें पढ़ी हैं। और वो तय करता है, कि पूरे देश को फिर से एक करेगा।
+d4 | His weapon is talking. He walks into a room where everybody could kill him, opens his mouth, and it feels like a sword fight. | उसका हथियार है, बातें। वो ऐसे कमरे में जाता है, जहाँ कोई भी उसे मार सकता है, मुँह खोलता है, और लगता है जैसे तलवारें चल रही हों।
+d5 | The website Collider put it at number one for the whole year. Not the best new anime. The best anime. | Collider ने इसे पूरे साल का number one कहा। सबसे अच्छा नया anime नहीं। सबसे अच्छा anime।
+d6 | The music is by Kevin Penkin, who also did Made in Abyss. And the drawings look like nothing else that came out this year. | इसका music Kevin Penkin का है, जिन्होंने Made in Abyss का music भी बनाया था। और इसकी drawing? इस साल किसी और anime की ऐसी नहीं है।
+d7 | Twelve episodes on Prime Video, and a sequel is confirmed. | Prime Video पर बारह episode, और इसका अगला हिस्सा भी पक्का है।
+== 6
+e0 | Number six. | Number six.
+e1 | Sentenced to Be a Hero. | Sentenced to Be a Hero।
+e2 | In this world, being a hero isn't an honour. It's the worst punishment there is. | इस दुनिया में hero बनना कोई इज़्ज़त की बात नहीं है। ये सबसे बड़ी सज़ा है।
+e3 | Commit a terrible crime, and they send you to fight monsters. And when you die, they bring you back, and they send you again. Forever. | कोई बड़ा जुर्म करो, और वो आपको राक्षसों से लड़ने भेज देते हैं। और जब आप मर जाते हो, तो वो आपको ज़िंदा करते हैं, और फिर से भेज देते हैं। हमेशा के लिए।
+e4 | Xylo used to command knights. He's here because he killed a goddess. And then he finds another one, asleep in a coffin, and she picks him. | ज़ायलो कभी knights का commander था। वो यहाँ इसलिए है, क्योंकि उसने एक देवी को मार डाला। और फिर उसे एक और देवी मिलती है, एक ताबूत में सोई हुई। और वो उसी को चुन लेती है।
+e5 | His team is a thief, a liar, and a man who thinks he's a king. They're the worst people you could ask for, and you'll love every one of them. | उसकी team में एक चोर है, एक झूठा, और एक आदमी जो ख़ुद को राजा समझता है। इनसे बुरे लोग नहीं मिलेंगे, और आपको सबसे प्यार हो जाएगा।
+e6 | It was meant to start in 2025. The team held it back to make it better, and the first episode alone shows you why. | ये दो हज़ार पच्चीस में शुरू होने वाला था। team ने इसे और अच्छा बनाने के लिए रोक लिया, और वजह पहले ही episode में दिख जाती है।
+e7 | Twelve episodes, and season two is confirmed. If you want big, loud, brutal fights, start here. | बारह episode, और season two पक्का है। अगर आपको बड़ी, धमाकेदार, ख़तरनाक fights चाहिए, तो यहीं से शुरू करो।
+== 5
+f0 | Number five. | Number five.
+f1 | The Ramparts of Ice. | The Ramparts of Ice।
+f2 | Koyuki keeps everybody at a distance. At school they think she's cold. She isn't. She's just tired of getting hurt. | कोयुकी सबको ख़ुद से दूर रखती है। school में सब सोचते हैं, वो घमंडी है। ऐसा नहीं है। वो बस चोट खाते-खाते थक गई है।
+f3 | Then three people refuse to leave her alone. The popular girl, the friendly one, and the quiet one who notices everything. | फिर तीन लोग उसे अकेला छोड़ने से मना कर देते हैं। एक popular लड़की, एक सबसे घुलने-मिलने वाला, और एक चुपचाप रहने वाला, जो सब कुछ देख लेता है।
+f4 | Everybody likes somebody. Nobody says it out loud. You will be shouting at your screen. | सबको कोई न कोई पसंद है। कोई बोलता नहीं। और आप screen पर चिल्ला रहे होगे।
+f5 | There's no villain here. It's all about that moment when you want to say something true, and you say, it's fine, instead. | यहाँ कोई villain नहीं है। ये कहानी उस पल की है, जब आप सच बोलना चाहते हो, और बस कह देते हो, कोई बात नहीं।
+f6 | Season one came out in April. The second and last season has just finished. So the whole story is done, and it's all there on Netflix. | season one April में आया था। दूसरा और आख़िरी season अभी-अभी ख़त्म हुआ है। यानी पूरी कहानी पूरी हो चुकी है, और सब Netflix पर है।
+f7 | And remember this name. Kocha Agasawa. That's who wrote it. You'll hear that name again in a few minutes. | और एक नाम याद रखना। कोचा अगासावा। इसे इन्होंने लिखा है। कुछ मिनट बाद आप ये नाम फिर से सुनोगे।
+== 4
+g0 | Number four. | Number four.
+g1 | Journal with Witch. | Journal with Witch।
+g2 | This one has the highest score of any new anime this year. | इस साल के सारे नए anime में, सबसे ऊँचा score इसी का है।
+g3 | Makio writes novels, she lives alone, and she likes it that way. Then her sister dies. A sister she couldn't stand. And there's a daughter left behind. | माकियो novels लिखती है, अकेली रहती है, और उसे यही पसंद है। फिर उसकी बहन की मौत हो जाती है। वो बहन, जिसे वो बिल्कुल पसंद नहीं करती थी। और पीछे रह जाती है, उसकी बेटी।
+g4 | So Makio takes the girl home. And only then does she realise, she has no idea what to do with a teenager. | तो माकियो उस लड़की को अपने घर ले आती है। और तब जाकर उसे एहसास होता है, कि उसे पता ही नहीं, एक teenager के साथ करना क्या है।
+g5 | She gives her a notebook, and tells her to write things down. Even the things she can't say to anybody. | वो उसे एक diary देती है, और कहती है, इसमें लिखो। वो बातें भी, जो तुम किसी से नहीं कह सकतीं।
+g6 | People don't tell you this, but it's funny, too. Two people with nothing in common, trying to share one kitchen. | एक बात कोई नहीं बताता, ये मज़ेदार भी है। दो लोग, जिनमें कुछ भी एक जैसा नहीं, और एक ही kitchen।
+g7 | Anime News Network called it the most powerful thing you'll watch all year. Just keep some tissues close. | Anime News Network ने कहा, इस साल आप इससे ज़्यादा असरदार कुछ नहीं देखोगे। बस tissue पास में रख लेना।
+== extra
+x1 | Before the top three, four more that came very close. | top three से पहले, चार और anime, जो बहुत क़रीब आकर रह गए।
+x2 | Jaadugar: A Witch in Mongolia. The Mongol army takes everything from a girl called Sitara, so she gets inside their empire, and starts planning her revenge. | Jaadugar: A Witch in Mongolia। मंगोल सेना सितारा से सब कुछ छीन लेती है, तो वो उन्हीं के साम्राज्य के अंदर पहुँचकर, अपना बदला plan करने लगती है।
+x3 | Smoking Behind the Supermarket with You. He's forty-five, he's exhausted, and the best part of his day is a cigarette break with a stranger. | Smoking Behind the Supermarket with You। वो पैंतालीस साल का है, थका हुआ है, और उसके दिन का सबसे अच्छा हिस्सा है, एक अजनबी के साथ थोड़ी सी गपशप।
+x4 | Though I Am an Inept Villainess. Two girls at the palace have their bodies swapped. One is furious. The other one has never felt so healthy. | Though I Am an Inept Villainess। महल की दो लड़कियों के शरीर आपस में बदल जाते हैं। एक ग़ुस्से में है। और दूसरी ने, ख़ुद को इतना तंदुरुस्त कभी महसूस नहीं किया।
+x5 | And Marriagetoxin. A master of poison has to find a wife, and he has no idea how to talk to women. | और Marriagetoxin। ज़हर के एक उस्ताद को शादी करनी है, और उसे लड़कियों से बात करना आता ही नहीं।
+== 3
+i0 | Number three. | Number three.
+i1 | Love Unseen Beneath the Clear Night Sky. | Love Unseen Beneath the Clear Night Sky।
+i2 | In Anime Corner's big season votes, no other new anime this year got a bigger share. | Anime Corner के season votes में, इस साल किसी और नए anime को इतने votes नहीं मिले।
+i3 | Kakeru is shy, and he keeps to himself. Then he meets Koharu at university. She's bright, she's stubborn, and she's blind. | काकेरु शर्मीला है, और अपने में ही रहता है। फिर university में उसे मिलती है कोहारु। हँसमुख है, ज़िद्दी है, और वो देख नहीं सकती।
+i4 | He finds out what she wants most in the world. She wants to set off fireworks. Big ones. Even though she'll never see them. | उसे पता चलता है, कि कोहारु को दुनिया में सबसे ज़्यादा क्या चाहिए। वो आतिशबाज़ी करना चाहती है। बड़ी वाली। जबकि वो उसे कभी देख नहीं पाएगी।
+i5 | That's the whole story. One wish, and one guy trying to make it happen. And slowly, you understand why it matters so much to her. | बस यही पूरी कहानी है। एक ख़्वाहिश, और एक लड़का, जो उसे पूरा करना चाहता है। और धीरे-धीरे आपको समझ आता है, कि ये उसके लिए इतना ज़रूरी क्यों है।
+i6 | Twelve episodes. No waiting for another season, no loose ends. | बारह episode। न अगले season का इंतज़ार, न कोई अधूरी बात।
+i7 | Don't look it up. Don't read the comments. Just watch it. Maybe not on a bus. | इसके बारे में कुछ search मत करना। comments मत पढ़ना। बस देख लेना। हाँ, bus में मत देखना।
+== 2
+j0 | Number two. | Number two.
+j1 | You and I Are Polar Opposites. | You and I Are Polar Opposites।
+j2 | Kocha Agasawa. I told you to remember that name. The same person wrote number five, and number two. | कोचा अगासावा। मैंने कहा था, ये नाम याद रखना। number five और number two, दोनों एक ही इंसान ने लिखे हैं।
+j3 | Suzuki is loud, and popular, and always worried about what people think. Tani is quiet, and says exactly what he means. And she's crazy about him. | सुज़ुकी शोर मचाती है, popular है, और हमेशा सोचती है कि लोग क्या कहेंगे। तानी चुप रहता है, और जो मन में है वही बोलता है। और सुज़ुकी उस पर फ़िदा है।
+j4 | Any other romance would make you wait a whole season for one confession. This one does it in the very first episode. | कोई और romance होता, तो एक confession के लिए पूरा season इंतज़ार कराता। ये काम यहाँ पहले ही episode में हो जाता है।
+j5 | And that's the trick. The question isn't, will they get together. It's, okay, we're together. Now what? | और यही इसका कमाल है। सवाल ये नहीं है, कि दोनों मिलेंगे या नहीं। सवाल है, अच्छा, मिल गए। अब क्या?
+j6 | Then it does the same thing with their friends, one by one, until you care about the whole class. | फिर ये उनके दोस्तों के साथ भी यही करता है, एक-एक करके, जब तक आपको पूरी class से प्यार न हो जाए।
+j7 | Both seasons came out this year, and the story is finished. If you just want to smile for a weekend, this is it. | दोनों season इसी साल आए, और कहानी पूरी हो चुकी है। अगर आपको बस एक weekend मुस्कुराना है, तो यही देखना।
+j8 | So what could possibly beat that? | तो इससे ऊपर कौन हो सकता है?
+== sub
+s1 | One second before number one. If you're going to start even one of these tonight, hit subscribe, so you don't miss the next list. | number one से पहले बस एक second। अगर इनमें से एक भी anime आप आज शुरू करने वाले हो, तो subscribe कर दो, ताकि अगली list miss न हो।
+== 1
+k0 | Number one. | Number one.
+k1 | Witch Hat Atelier. | Witch Hat Atelier।
+k2 | We used five rankings this time. This is the only anime that made the top three in every one of them. | इस बार हमने पाँच rankings देखीं। और ये अकेला anime है, जो पाँचों में top three में है।
+k3 | Everyone in this world thinks magic is something you're born with. That's a lie. And one girl finds out by accident, and it costs her everything. | इस दुनिया में सब मानते हैं, कि जादू पैदाइशी होता है। ये झूठ है। और एक लड़की को ये ग़लती से पता चल जाता है। और इसकी क़ीमत, उसका सब कुछ है।
+k4 | What makes it special is that the magic has rules. It's ink, and circles. Draw one line wrong, and something terrible can happen. So every spell feels like holding your breath. | इसे ख़ास बनाता है ये, कि जादू के नियम हैं। स्याही, और गोले। एक line ग़लत खींची, और कुछ भयानक हो सकता है। इसलिए हर जादू पर आपकी साँस रुक जाती है।
+k5 | But really, it's about learning. About being bad at something you love, and doing it anyway, next to people who are better than you. | लेकिन असल में ये कहानी सीखने की है। जिस चीज़ से आप प्यार करते हो, उसमें कच्चे होने की। और फिर भी उसे करते रहने की, उन लोगों के बीच, जो आपसे बेहतर हैं।
+k6 | The team worked on it for about three and a half years. Pause it anywhere, and you'd want it on your wall. | team ने इस पर क़रीब साढ़े तीन साल काम किया। कहीं भी pause करो, और मन करेगा, इसे दीवार पर लगा लो।
+k7 | More people watched it than any other new anime this year, and a second season is already confirmed. | इस साल इससे ज़्यादा लोगों ने कोई और नया anime नहीं देखा, और दूसरा season भी पक्का है।
+k8 | If you have a friend who says they don't watch anime, send them this one. | अगर आपका कोई दोस्त कहता है, कि वो anime नहीं देखता, तो उसे ये भेज दो।
+== bonus
+q1 | And now, the bonus. It's so new that you won't find it on any list. Because we made it. | और अब, bonus। ये इतना नया है, कि आपको किसी list में नहीं मिलेगा। क्योंकि इसे हमने बनाया है।
+q2 | There's a killer in this city who never touches anybody. A rich man dies live on the radio, with sixty thousand people listening. | इस शहर में एक क़ातिल है, जो किसी को छूता तक नहीं। एक अमीर आदमी radio पर live मर जाता है, और साठ हज़ार लोग सुन रहे होते हैं।
+q3 | The only clue is on the tape. One second before his heart stops, there's a click. | सुराग़ सिर्फ़ एक है, उस tape पर। उसका दिल रुकने से एक second पहले, एक click।
+q4 | Eli Marsh works nights in the police archive, and he hears things nobody else can hear. And the deeper he digs, the more it all points back to him. | ईलाय मार्श रात को police archive में काम करता है, और वो सुन लेता है, जो कोई और नहीं सुन पाता। और वो जितना गहरा जाता है, सब कुछ उतना ही उसी की तरफ़ इशारा करता है।
+q5 | The Quiet Hour. An original anime, only on this channel. | The Quiet Hour। एक original anime, सिर्फ़ इसी channel पर।
+== outro
+z1 | So, which one are you starting tonight? Tell me in the comments. I'll see you in the next one. | तो आज रात कौन सा शुरू कर रहे हो? comment में लिख दो। मिलते हैं अगले video में।

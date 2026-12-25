@@ -1,0 +1,3 @@
+#!/bin/bash
+# ./py FILE.py ... : runs a step with the right Python
+exec ~/.cache/anime-top10-video/venv/bin/python "$@"
