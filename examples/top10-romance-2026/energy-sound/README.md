@@ -10,3 +10,9 @@ An energetic narrator and music with drive, light humour only, no cartoon sounds
 6. `mix.py` plays the track (saw bass, wide chords, strings, four-on-the-floor drums, builds and drops tied to the story) and keeps every line about 10 dB above everything else. The crowd sound is optional: save it as `sfx/0237.ogg`.
 
 The line names in `lines.py` and `mix.py` belong to that one section. For another section, change them.
+
+## The newest voice (second test)
+
+`newest-voice/` has a quicker, more conversational narrator: the stock voice `ballad`, told to talk like one fan to another. Use its `act.py` and `prep_voice.py` in place of the ones above, and run `choose.py` between them. It hears every take, checks the words and measures pitch, swing and pace. Then go on with `lines.py`.
+
+What was aimed for, measured on a narrator the owner likes: middle pitch about 180 Hz, swing about 12 semitones, 200-230 words a minute, 2-4 % quiet. Only the style is matched. Never copy a real person's voice.

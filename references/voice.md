@@ -31,3 +31,5 @@ def say(lang, text, how):
 Also give that language a new `voice` name in `show.py` (any name). Finished takes are found by that name, so the old voice's takes would be used again.
 
 The file is in `.gitignore`. Keep keys in the environment or a private file, never in the code, and never print them.
+
+**The newest narrator (test, December 2026)** is in `examples/top10-romance-2026/energy-sound/newest-voice/`: `gpt-audio-1.5` with the voice `ballad`. Things learned: closing the gaps between sentences to 0.12 s does more for energy than raising the pitch; the accent changes from take to take, so record 8 or more and compare; the listening model is not reliable about accents.
