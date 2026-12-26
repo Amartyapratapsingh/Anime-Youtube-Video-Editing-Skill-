@@ -15,6 +15,8 @@
 - Look at the first and last picture of each shot at full size. No half-finished cuts, no letters.
 - `OPEN_SFX` puts recorded sounds on exact moments (sword on metal, breaking wood). Find the moment in the picture first, then write the second. Files go in `sfx/`. Use only sounds you may use, such as CC0.
 
+**Talking scenes.** The streaming channels post whole scenes of 1-3 minutes on YouTube. Some are in English with nothing written on them; those are the best. `talkfind.py` types every clip out and lists only the stretches with a clean picture. A scene must work without understanding the words: a hug, a shout, feeding somebody toast. Start it on a face, not on a title card, and stop before the picture jumps to something else. Channel logos and the copyright line are cut away with `LOGO`.
+
 **The end grid (`GRID`)**: 3-4 calm shots with a clear face per show; they play very small.
 
 **Channel logos** in a corner (a TV station, a streaming service): add the trailer to `LOGO` with the way the reader spells it and the part of the picture to keep. The shot is then cropped and enlarged a little instead of thrown away.

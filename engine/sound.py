@@ -82,6 +82,31 @@ def rec(name, speed=1.0, d=None):
     if not f: print("no sound file for", name, "- left out"); return None
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "2", "-ar", str(int(SR / speed)), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy(); e = np.abs(x).max(1); x = x[max(0, int(np.argmax(e > e.max() * .12)) - int(.003 * SR)):]; x = x[:int(d * SR)] if d else x; q = min(len(x), int(.06 * SR)); x[-q:] *= np.linspace(1, 0, q)[:, None]; return x / (np.abs(x).max() + 1e-6)
 
+def soft_opening(n, d):
+    """A quiet cold open for love stories: a music box line on the piano, harp, strings that rise to the biggest moment, two heartbeats before it, and a breath before the talking."""
+    m = np.zeros((n, 2), np.float32); b = np.zeros_like(m); o = Orchestra(m, 21); cut = np.cumsum([0] + [x for _, x in V.OPEN])[:-1]; big = float(cut[V.OPEN_BIG]); ch = [(53, 57, 60), (50, 53, 57), (46, 50, 53), (48, 52, 55)]
+    for i in range(int((d - .6) / .5)):
+        t = i * .5; k = ch[int(t / 2) % 4]; u = t / d
+        if big - .55 < t < big - .02: continue
+        o.play("piano", (k[2] + 24, k[0] + 24, k[1] + 24, k[2] + 12)[i % 4], t, 1.6, .30 + .15 * u); t > big and o.play("harp", k[i % 3] + 12 + 12 * (i // 3 % 2), t + .25, 1.0, .34)
+        if i % 4 == 0: o.play("bass", k[0] - 12, t, 1.9, .22 + .25 * u, attack=.3); [o.play(q, z, t, 1.95, .20 + .30 * u, attack=.5) for q, z in (("celli", k[0]), ("violas", k[1] + 12))]
+    for z, k in enumerate((72, 77, 81, 84)): o.play("violins", k, big + z * .5, max(1, d - .5 - big - z * .5), .34, attack=.25)
+    h = I.heart(); [lay(b, h, big - x, .5) for x in (1.5, .75)]; o.hit("swell", big, .45, end=True); o.hit("cymbal", big, .16); [lay(b, whoosh(.8, 200, 2600, .6), t - .45, .10) for t in cut[1:]]
+    for name, at, g, q in V.OPEN_SFX:
+        x = rec(name, q.get("speed", 1.0), q.get("d")); x is not None and lay(b, x, at, g, q.get("pan", 0.0))
+    from scipy.signal import fftconvolve
+    room = I.reverb(1.8, 200, 6000, 6)[:int(2 * SR)]; wet = np.stack([fftconvolve(m[:, c], room[:, c])[:n] for c in (0, 1)], 1); x = m + .3 * wet; x = x * (.16 / (np.sqrt(np.mean(x ** 2)) + 1e-6)) + b * .6; k = int((d - .35) * SR); q = int(.35 * SR); x[k:k + q] *= np.linspace(1, 0, q)[:, None]; x[k + q:] = 0; return x.astype(np.float32)
+
+def scenes(S, n, voice):
+    """The characters' own voices, brought to the narrator's loudness, and where they are."""
+    import subprocess
+    b = np.zeros((n, 2), np.float32); env = np.zeros(n, np.float32)
+    for s in S:
+        for a, e, q in s.get("talk", []):
+            i = int((s["start"] + a) * SR); m = int((e - a) * SR); x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{q['a']:.3f}", "-t", f"{e - a:.3f}", "-i", str(D / f"trailers/{q['src']}.mp4"), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)[:m].copy()
+            p = np.sqrt(np.convolve(x.mean(1) ** 2, np.ones(4800) / 4800, "same")); x *= 10 ** ((voice - 20 * np.log10(np.percentile(p, 85) + 1e-6)) / 20 + .05); f = int(.09 * SR); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-2 * f:] *= np.linspace(1, 0, 2 * f)[:, None]; b[i:i + len(x)] += np.tanh(x * 1.2) / 1.2; env[i:i + m] = 1
+    k = int(.2 * SR); return b, np.convolve(np.pad(env, (k, k), "edge"), np.hanning(2 * k + 1) / np.hanning(2 * k + 1).sum(), "valid")[:n] if env.any() else env
+
 def opening(n, d):
     """The cold open. A quiet first shot, then drums and low strings that build, a hole just before the biggest moment, and silence just before the talking.
     show.OPEN_SFX puts recorded sounds on exact frames. Without it, made sounds land on every cut."""
@@ -121,7 +146,8 @@ def main(lang):
     for a, b, i in L:  # every line on its own: never less than 11 dB under the voice
         p, q = int(a * SR), int(b * SR); gap = db(v[p:q]) - db(bed[p:q])
         if gap < 11: f = int(.12 * SR); g = np.ones(q - p + 2 * f, np.float32) * 10 ** ((gap - 11.3) / 20); g[:f] = np.linspace(1, g[f], f); g[-f:] = np.linspace(g[f], 1, f); lo = max(0, p - f); hi = min(n, q + f); bed[lo:hi] *= g[lo - (p - f):lo - (p - f) + hi - lo, None]
-    if S[0]["sc"] == "open": dop = S[0]["dur"]; ns = int((dop + .5) * SR); op = opening(ns, dop); op *= 10 ** ((voice + 1.5 - db(op[:int(dop * SR)])) / 20); bed[:ns] += op  # the opening is as loud as the talking that follows
+    if S[0]["sc"] == "open": dop = S[0]["dur"]; ns = int((dop + .5) * SR); op = (soft_opening if V.OPEN_SOFT else opening)(ns, dop); op *= 10 ** ((voice + 1.5 - db(op[:int(dop * SR)])) / 20); bed[:ns] += op  # the opening is as loud as the talking that follows
+    talk, quiet = scenes(S, n, voice); bed = bed * (1 - quiet)[:, None] + talk  # while the characters speak there is no music of ours
     gaps = [(round(float(db(v[int(a * SR):int(b * SR)]) - db(bed[int(a * SR):int(b * SR)])), 1), i) for a, b, i in L]; print(lang, "voice over music, smallest:", sorted(gaps)[:5], "middle:", np.median([g for g, _ in gaps]))
     x = st(v) + bed; f = int(.8 * SR); x[-f:] *= np.linspace(1, 0, f)[:, None] ** 1.3; x[:int(.05 * SR)] *= np.linspace(0, 1, int(.05 * SR))[:, None]; pk = np.abs(x).max(); x = x / pk * .9
     import subprocess; raw = str(D / f"work/out/{lang}-raw.wav"); w = subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_f32le", raw], input=x.astype("<f4").tobytes(), check=True)

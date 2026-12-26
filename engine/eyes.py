@@ -17,7 +17,7 @@ def sheet(jobs, name, wide=5):
     im.save(D / f"work/chk/{name}.jpg", quality=88); print(f"work/chk/{name}.jpg", len(jobs), "pictures")
 if len(sys.argv) > 1:
     l = sys.argv[1]; f = str(D / f"final/{V.NAME}-{l}.mp4"); S, T = timeline(l); A = {x["id"]: s["start"] + x["at"] for s in S for x in s["lines"]}; c = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
-    X = [A[V.TITLE[0]] + 1.5] + [t for s in S if s["rank"] for t in (s["start"] + 1, A[s["lines"][1]["id"]] + 1.6)] + [A[k] + (4 if isinstance(q[0], list) else 2.6) for k, q in V.STATS.items()] + [A[k] + 1.5 for k in V.NEAR if k in A] + [s["start"] + 5 for s in S if s["sc"] in ("sub", "bonus", "outro")]
+    X = [A[V.TITLE[0]] + 1.5] + [t for s in S if s["rank"] for t in (s["start"] + 1, A[s["lines"][1]["id"]] + 1.6)] + [A[k] + (4 if isinstance(q[0], list) else 2.6) for k, q in V.STATS.items()] + [A[k] + 1.5 for k in V.NEAR if k in A] + [s["start"] + a + (b - a) * z for s in S for a, b, _ in s.get("talk", []) for z in (.3, .8)] + [s["start"] + 5 for s in S if s["sc"] in ("sub", "bonus", "outro")]
     sheet([(c(t), f, float(t)) for t in range(48)], f"{l}-start", 8); sheet([(c(t), f, t) for t in sorted(X)], f"{l}-words")
 else:
     U = {}

@@ -32,6 +32,16 @@
 - In `zsh`, `$S` with several words in it stays one word. The scripts use bash for this reason.
 - A login wall on YouTube comes and goes. Download all trailers early.
 
+**From the romance video (December 2026)**
+- Two programs drawing the same section at the same time destroy the file. Check that nothing is running before starting `film.sh` again.
+- Voice services may refuse several jobs at once; `record.py` keeps what is done, so just run it again.
+- If a rank call always repeats itself, take the good one from an earlier video with the same voice.
+
+**From the sound tests (December 2026)**
+- "More engaging" did not mean more jokes. Stand-up lines and comedy sounds were called "too far". It meant energy, in the voice and in the music.
+- A model that acts (`gpt-audio-1.5`) sounds livelier than plain text to speech with the same voice name. It talks slower, so speed it up by 10-17 %.
+- Show a one-minute test before redoing a whole video.
+
 **Law and honesty**
 - Clips belong to their studios. Keep each short, talk over it, name the show, and say it is review and commentary. This lowers the risk of a claim; it does not remove it.
 - The description says that the narration is AI-generated.

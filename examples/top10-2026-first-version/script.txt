@@ -1,0 +1,113 @@
+# id | English | Hindi | how it is said | Hindi pace.   == section
+== hook
+h1 | Around two hundred and fifty new anime came out in 2026. | दो हज़ार छब्बीस में क़रीब ढाई सौ नए anime आए। | fast, confident, pulling the viewer in | 1.1
+h2 | Most of them, you can skip. These ten, you can't. | ज़्यादातर आप छोड़ सकते हो। लेकिन ये दस? बिल्कुल नहीं। | punchy, a small pause between the two sentences | 1.1
+h3 | We put six different rankings together. Fan scores, critics, votes, and how many people actually watched. | हमने छह अलग-अलग ranking मिलाईं। fans के score, critics, votes, और कितने लोगों ने सच में देखा। | quick and clear | 1.1
+h4 | And the anime with the highest score of the year? It's not our number one. | और साल का सबसे ज़्यादा score वाला anime? वो हमारा number one नहीं है। | teasing, a secret | 1.08
+h5 | These are the ten best anime of 2026. And stay till the end, because the bonus pick is one you've never heard of. | ये हैं दो हज़ार छब्बीस के दस सबसे बेहतरीन anime। और आख़िर तक रुकना, क्योंकि bonus वाला anime आपने कभी सुना ही नहीं होगा। | big, excited | 1.1
+== 10
+a0 | Number ten. | Number ten. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+a1 | Mushoku Tensei, season three. | मुशोकू टेन्सेई, season three। | announcing the title with weight | 1.05
+a2 | Rudeus finally has the quiet life he always wanted. A home. A family. | रूडियस को आख़िरकार वो सुकून भरी ज़िंदगी मिल गई है, जो उसे हमेशा से चाहिए थी। एक घर। एक परिवार। | warm, relaxed | 1.08
+a3 | Then an old man turns up at his door. It's him. From the future. | फिर एक दिन एक बूढ़ा आदमी उसके सामने आ खड़ा होता है। वो ख़ुद है। भविष्य से आया हुआ। | mystery, slowing on the last words | 1.05
+a4 | And he's come to tell him exactly how he loses all of it. | और वो बताने आया है, कि ये सब कुछ उससे कैसे छिनने वाला है। | dark, quiet | 1.05
+a5 | It also goes back to Eris, training in the frozen north, until she's strong enough to stand next to him. | ये season एरिस की कहानी भी दिखाता है। बर्फ़ीले north में उसकी training, ताकि वो एक दिन रूडियस के बराबर खड़ी हो सके। | warm, admiring | 1
+a6 | Fourteen episodes are out, and part two is confirmed for 2027. One warning: this story is for adults, and you have to start from season one. | चौदह episode आ चुके हैं, और part two दो हज़ार सत्ताईस में आएगा। बस एक बात। ये कहानी बड़ों के लिए है, और इसे season one से ही शुरू करना। | friendly advice | 1
+== 9
+b0 | Number nine. | Number nine. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+b1 | The Apothecary Diaries, season three. | The Apothecary Diaries, season three। | announcing the title with weight | 1.05
+b2 | Maomao would rather taste poison than talk about her feelings. | माओमाओ को ज़हर चखना मंज़ूर है, लेकिन अपनी feelings पर बात करना? बिल्कुल नहीं। | amused | 1.1
+b3 | But the palace keeps handing her secrets. And this season, they go all the way up to the royal family. | लेकिन महल उसे बार-बार नए राज़ थमा देता है। और इस बार वो राज़ सीधे शाही परिवार तक जाते हैं। | intrigued | 1.1
+b4 | No swords. No superpowers. Just the smartest person in the room, working out who's lying. | न तलवारें, न superpower। बस कमरे की सबसे तेज़ लड़की, जो पकड़ लेती है कि झूठ कौन बोल रहा है। | sharp, clean | 1.08
+b5 | A pale woman with red eyes has the whole capital believing in miracles. A swarm of locusts is coming. And Maomao doesn't believe in miracles. | लाल आँखों वाली एक सफ़ेद औरत ने पूरी राजधानी को चमत्कारों पर यक़ीन दिला दिया है। टिड्डियों का झुंड आने वाला है। और माओमाओ? वो चमत्कारों को नहीं मानती। | mysterious, then dry | 1
+b6 | And then there's Jinshi. His secret is out, and he's getting very tired of pretending. Three seasons of slow burn, and it's finally catching fire. | और फिर है जिंशी। उसका राज़ खुल चुका है, और वो नाटक करते-करते थक गया है। तीन season से धीरे-धीरे सुलगता ये रिश्ता, अब आग पकड़ रहा है। | playful, teasing | 1
+b7 | The first half is out now, and the second half starts in April. | पहला हिस्सा आ चुका है, और दूसरा हिस्सा April में शुरू होगा। | quick, informative | 1
+== 8
+c0 | Number eight. | Number eight. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+c1 | Journal with Witch. | Journal with Witch। | announcing the title, gentle | 1.0
+c2 | No fights. No magic. Not even a real witch. | न कोई लड़ाई। न कोई जादू। असली विच तक नहीं है। | simple, honest | 1.05
+c3 | A fifteen-year-old girl loses both her parents. And the aunt who takes her in is a novelist, who can barely look after herself. | पंद्रह साल की एक लड़की अपने माँ-बाप को खो देती है। और जो मौसी उसे अपने घर ले आती है, वो एक लेखिका है, जो ख़ुद को भी मुश्किल से संभाल पाती है। | gentle, sad | 1.05
+c5 | She's honest about it, too. She tells the girl: I don't know if I can love you. But I will never walk all over you. | और वो इस बारे में ईमानदार भी है। वो लड़की से साफ़ कहती है, मुझे नहीं पता मैं तुमसे प्यार कर पाऊँगी या नहीं। लेकिन मैं तुम्हें कभी कुचलूँगी नहीं। | quiet, honest | 1
+c4 | They don't fix each other. They just learn to share a home. And it hits harder than any battle on this list. | वो एक-दूसरे को ठीक नहीं करतीं। बस साथ रहना सीखती हैं। और ये कहानी इस लिस्ट की हर लड़ाई से ज़्यादा गहरी लगती है। | tender, sincere | 1.05
+c6 | It came out in January, right next to Frieren and Jujutsu Kaisen. Nobody expected it to keep up. And it ended up with one of the best scores of the whole year. | ये January में आया था, ठीक फ्रीरेन और जुजुत्सु काइसेन के साथ। किसी को उम्मीद नहीं थी कि ये टिक पाएगा। और आख़िर में, इसे साल के सबसे अच्छे scores में से एक मिला। | impressed, warm | 1
+c7 | Thirteen episodes, one complete season. Don't binge it. Watch one a night. | तेरह episode, एक पूरा season। इसे एक साथ मत देखना। हर रात, बस एक episode। | gentle advice | 1
+== 7
+d0 | Number seven. | Number seven. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+d1 | Bleach: Thousand-Year Blood War. The Calamity. | Bleach: Thousand-Year Blood War. The Calamity। | epic, announcing | 1.05
+d2 | This is the end. Ichigo, against a king who can see the future, and rewrite it. | ये आख़िरी जंग है। इचिगो के सामने है एक ऐसा राजा, जो भविष्य देख सकता है, और उसे बदल भी सकता है। | epic, tense | 1.08
+d5 | Every captain, every old friend, even a few old enemies. Everybody who ever mattered in this story gets one last fight. | हर captain, हर पुराना दोस्त, और कुछ पुराने दुश्मन भी। इस कहानी में जिसने भी कभी कुछ मायने रखा, उसे एक आख़िरी लड़ाई मिलती है। | epic, nostalgic | 1
+d3 | The last two episodes were pushed back by weeks, just so the team could polish the animation. | आख़िरी दो episode कई हफ़्ते टाले गए, सिर्फ़ इसलिए कि animation में कोई कमी न रह जाए। | impressed | 1.1
+d6 | And it paid off. In the week of the finale, one out of every four votes in Anime Corner's weekly poll went to Bleach. | और मेहनत रंग लाई। finale वाले हफ़्ते, Anime Corner के poll में हर चार में से एक vote Bleach को मिला। | impressed | 1
+d4 | Twenty-two years after its first episode, Bleach finally got the ending it deserved. | पहले episode के बाईस साल बाद, Bleach को आख़िरकार वो अंत मिला, जिसका वो हक़दार था। | satisfied, big | 1.05
+d7 | If you gave up on Bleach years ago, this is your reason to come back. Start with Thousand-Year Blood War, part one. | अगर आपने Bleach सालों पहले छोड़ दिया था, तो लौटने की वजह यही है। Thousand-Year Blood War के part one से शुरू करना। | inviting | 1
+== 6
+e0 | Number six. | Number six. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+e1 | Black Clover, season two. | Black Clover, season two। | announcing the title with energy | 1.05
+e2 | It stopped at episode one hundred and seventy. And then, silence. For more than five years. | episode एक सौ सत्तर पर ये रुक गया था। और फिर, ख़ामोशी। पाँच साल से भी ज़्यादा। | dramatic, a pause before silence | 1.08
+e3 | This October, Asta came back. Still no magic. Still the loudest person alive. | इस अक्टूबर, आस्ता लौट आया। जादू अब भी नहीं है। और आवाज़? अब भी सबसे ऊँची। | grinning, energetic | 1.1
+e5 | Yami, the captain who gave him a home, has been taken. And there are only days left before he's sacrificed. | यामी, वो captain जिसने उसे घर दिया था, दुश्मन के क़ब्ज़े में है। और उसकी बलि में बस कुछ ही दिन बाक़ी हैं। | urgent, tense | 1
+e4 | And now he's charging straight into the Spade Kingdom. Fans waited half a decade for this fight, and it was worth it. | और अब वो सीधा Spade Kingdom में घुस रहा है। fans ने इस लड़ाई का पाँच साल इंतज़ार किया, और इंतज़ार बेकार नहीं गया। | hyped | 1.12
+e6 | The biggest change is behind the scenes. The old show ran every single week, all year long. This one is a proper season, and you can feel that extra time in every punch. | सबसे बड़ा बदलाव परदे के पीछे है। पुराना show पूरे साल, हर हफ़्ते चलता था। इस बार ये एक proper season है, और वो extra time हर मुक्के में दिखता है। | explaining, enthusiastic | 1
+e7 | And it's still airing, so by the time it ends, it could easily climb higher than this. | और ये अभी चल ही रहा है। तो हो सकता है, ख़त्म होते-होते ये इस list में और ऊपर पहुँच जाए। | teasing | 1
+== 5
+f0 | Number five. | Number five. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+f1 | Witch Hat Atelier. | Witch Hat Atelier। | announcing the title with wonder. Atelier is said at-ul-YAY | 1.0
+f2 | The best brand-new anime of the year. | इस साल का सबसे अच्छा, बिल्कुल नया anime। | sure | 1.05
+f3 | Coco dreams of being a witch. But everyone says you have to be born one. | कोको विच बनने का सपना देखती है। लेकिन सब कहते हैं, विच बनते नहीं, पैदा होते हैं। | warm, storytelling | 1.08
+f4 | Then she finds out the truth. Magic is drawn, with ink. Anyone could do it. | फिर उसे सच पता चलता है। जादू तो स्याही से बनाया जाता है। कोई भी कर सकता है। | wonder, a secret | 1.05
+f5 | And her very first spell goes terribly wrong. | और उसका पहला ही जादू, बहुत बुरी तरह बिगड़ जाता है। | dropping, ominous | 1.03
+f6 | So a man called Qifrey takes her in, and she becomes the one student who was never supposed to be there. | फिर कीफ्री नाम का एक आदमी उसे अपने साथ ले जाता है। और वो बन जाती है वो student, जिसे वहाँ होना ही नहीं चाहिए था। | storytelling, warm | 1
+f7 | This was meant to come out in 2025. The team took an extra year, and you can see exactly where it went. Every frame looks like a storybook that somebody taught to move. | ये दो हज़ार पच्चीस में आने वाला था। team ने एक साल और लिया, और वो साल परदे पर साफ़ दिखता है। हर frame ऐसा लगता है, जैसे किसी ने कहानी की किताब में जान डाल दी हो। | admiring, slow on the last sentence | 1
+f8 | The critics at CBR called it the best anime of the entire year. And if you've never watched anime before, this is the one to begin with. | CBR के critics ने इसे पूरे साल का सबसे अच्छा anime कहा। और अगर आपने आज तक कोई anime नहीं देखा, तो शुरुआत इसी से करना। | sure, inviting | 1
+== 4
+g0 | Number four. | Number four. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+g1 | Steel Ball Run. JoJo's Bizarre Adventure. | Steel Ball Run. JoJo's Bizarre Adventure। | announcing the title with swagger | 1.05
+g2 | America, 1890. A horse race from one ocean to the other. Fifty million dollars for the winner. | अमेरिका, अठारह सौ नब्बे। एक समंदर से दूसरे समंदर तक घोड़ों की race। और जीतने वाले को पाँच करोड़ dollar। | western swagger | 1.1
+g3 | Johnny Joestar can't walk. Then a stranger with two spinning steel balls makes his legs move. Just for a second. | जॉनी जोस्टार चल नहीं सकता। फिर एक अजनबी, घूमती हुई steel की गेंदों से, उसके पैर हिला देता है। बस एक पल के लिए। | building, amazed | 1.08
+g5 | And this race was never really about the money. Somebody is hiding something along the route, and people are dying for it. | और ये race असल में पैसों के लिए थी ही नहीं। रास्ते में कोई कुछ छुपा रहा है, और उसके लिए लोग मर रहे हैं। | low, mysterious | 1
+g4 | So he gets on a horse, and goes after him. Never seen JoJo? Start right here. | तो वो घोड़े पर बैठता है, और उसके पीछे निकल पड़ता है। JoJo कभी नहीं देखा? तो यहीं से शुरू करो। | bold, inviting | 1.1
+g6 | The first episode dropped in March, forty-seven minutes long. And then nothing, for six months. Fans were losing their minds. | पहला episode March में आया, पूरे सैंतालीस मिनट का। और फिर छह महीने तक, कुछ नहीं। fans पागल हो रहे थे। | amused | 1
+g7 | Then it came back in September, every single week, and it was worth the wait. The next stage is coming in June 2027. | फिर September में ये लौटा, हर हफ़्ते एक episode, और इंतज़ार वसूल हो गया। अगला stage June दो हज़ार सत्ताईस में आएगा। | satisfied | 1
+== extra
+x1 | Before we open the top three, here are four that just missed the list. | top three से पहले, ये चार anime, जो इस list में आते-आते रह गए। | quick, inviting | 1
+x2 | Oshi no Ko, season three. One single place away. Aqua believes his revenge is finally over, and Ruby takes the spotlight. | ओशी नो को, season three। बस एक जगह से चूक गया। आक्वा को लगता है उसका बदला पूरा हो गया, और अब spotlight में है रूबी। | quick, intriguing | 1
+x3 | Hell's Paradise, season two. Death row criminals, on an island that wants them dead. | Hell's Paradise, season two। मौत की सज़ा पाए मुजरिम, और एक ऐसा island, जो उन्हें ज़िंदा नहीं छोड़ना चाहता। | dark, quick | 1
+x4 | Nippon Sangoku. Japan has collapsed into three warring nations, and one young bookworm wants to put it back together, by out-thinking everybody. This is the hidden gem of the year. | निप्पोन सांगोकू। Japan तीन दुश्मन देशों में टूट चुका है, और किताबों का दीवाना एक लड़का, सिर्फ़ अपने दिमाग़ से उसे फिर से जोड़ना चाहता है। ये है इस साल का hidden gem। | intrigued, sure | 1
+x5 | And Cyberpunk: Edgerunners 2. Studio Trigger, back in Night City, with a brand new crew. | और Cyberpunk: Edgerunners two। Studio Trigger फिर से Night City में, एक बिल्कुल नई crew के साथ। | cool, energetic | 1
+== 3
+i0 | Number three. | Number three. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+i1 | Jujutsu Kaisen, season three. The Culling Game. | जुजुत्सु काइसेन, season three. The Culling Game। | announcing the title, intense | 1.05
+i2 | The most talked-about anime of the year in Japan, with more than eight million posts on X. | जापान में साल का सबसे ज़्यादा चर्चा वाला anime। एक्स पर अस्सी लाख से ज़्यादा post। | impressed, quick | 1.1
+i3 | Yuji is on the run, with an order out for his execution. And the man sent to kill him is Yuta Okkotsu. | यूजी भाग रहा है। उसकी मौत का हुक्म निकल चुका है। और उसे मारने भेजा गया है, यूता ओक्कोत्सु को। | tense, urgent | 1.08
+i4 | Across Japan, sorcerers are trapped in a game where you kill for points. And MAPPA went all out in every single fight. | पूरे जापान में जादूगर एक ऐसे खेल में फँसे हैं, जहाँ जान लेने पर points मिलते हैं। और मापा ने हर एक fight में जान लगा दी है। | intense, hyped | 1.1
+i5 | And then there's Maki. No spoilers. But there is one episode where she goes home to her family, and you will not forget it. | और फिर है माकी। कोई spoiler नहीं। लेकिन एक episode है, जिसमें वो अपने घर लौटती है। और वो episode आप कभी नहीं भूलोगे। | hushed, serious | 1
+i6 | More people followed this on AniList than any other anime this year. Part two arrives in October 2027. So if you stopped after Shibuya, you have time to catch up. | इस साल Ani List पर सबसे ज़्यादा लोगों ने इसी को follow किया। part two October दो हज़ार सत्ताईस में आएगा। तो अगर आप Shibuya के बाद रुक गए थे, अभी वक़्त है। | friendly, upbeat | 1
+== 2
+j0 | Number two. | Number two. | Say just these two words, once, strong and short, like announcing a rank | 1.05
+j1 | Re:Zero, season four. | Re:Zero, season four। | announcing the title. Re:Zero is said ray ZERO | 1.05
+j2 | This is it. The highest score of the year. Nobody beat it. | यही है वो। साल का सबसे ऊँचा score। इसे कोई नहीं हरा पाया। | revealing, impressed | 1.08
+j3 | Every time Subaru dies, he goes back, and tries again. And he's the only one who remembers. | सुबारू जब भी मरता है, वक़्त पीछे लौट जाता है, और वो फिर से कोशिश करता है। और ये बात सिर्फ़ उसी को याद रहती है। | dark, storytelling | 1.08
+j4 | This time, he's trapped in a tower in the middle of a desert. And something in there is taking away who he is. | इस बार वो रेगिस्तान के बीच एक मीनार में फँसा है। और वहाँ कोई चीज़ है, जो उससे उसकी पहचान ही छीन रही है। | chilling | 1.05
+j6 | The season comes in two halves. The first is called Loss. The second is called Recapture. And yes, it hurts exactly as much as that sounds. | ये season दो हिस्सों में है। पहले का नाम है Loss, यानी खोना। दूसरे का, Recapture, यानी वापस छीनना। और हाँ, ये उतना ही दर्द देता है, जितना सुनने में लगता है। | dark, dry humour at the end | 1
+j7 | Nineteen episodes, and a finale that runs for forty-five minutes. Fans voted it number one, and season five is already confirmed. | उन्नीस episode, और पैंतालीस मिनट का finale। fans ने इसे number one चुना, और season five का ऐलान भी हो चुका है। | impressed, building | 1
+j5 | So why isn't it number one? | तो फिर ये number one क्यों नहीं है? | teasing question | 1.05
+== sub
+s1 | Before I tell you, if you've found even one new show in this video, hit subscribe. It takes one second. | बताता हूँ। लेकिन उससे पहले, अगर इस video में आपको एक भी नया anime मिला हो, तो subscribe कर दो। बस एक second लगेगा। | friendly, quick, smiling | 1.12
+== 1
+k0 | Number one. | Number one. | Say just these two words, once, strong and short, like announcing a rank | 1.0
+k1 | Frieren: Beyond Journey's End, season two. | फ्रीरेन। Beyond Journey's End, season two। | announcing the winner with awe. Frieren is said free-REN | 1.0
+k2 | We checked six rankings. This is the only anime that made the top five in every single one. | हमने छह ranking देखीं। और ये अकेला anime है, जो छह की छह में top five में है। | proud, clear | 1.08
+k3 | The hero already won. Then he grew old, and he died. And the elf who travelled beside him is only now learning what he meant to her. | hero तो कब का जीत चुका। फिर वो बूढ़ा हुआ, और चला गया। और उसके साथ सफ़र करने वाली elf को अब समझ आ रहा है, कि वो उसके लिए क्या था। | tender, moving | 1.03
+k6 | That's the whole trick of Frieren. She lives for a thousand years. We don't. So every small, silly memory turns out to be the important one. | यही फ्रीरेन का जादू है। वो हज़ार साल जीती है। हम नहीं। इसलिए हर छोटी सी, मामूली सी याद ही, आख़िर में सबसे ज़रूरी निकलती है। | reflective, soft | 1
+k4 | Some episodes are huge battles. Some are just three people, walking. And you won't want either of them to end. | कुछ episode में ज़बरदस्त लड़ाइयाँ हैं। कुछ में बस तीन लोग हैं, जो चल रहे हैं। और आप चाहोगे, कि दोनों ही कभी ख़त्म न हों। | warm, sincere | 1.05
+k7 | And when it does fight, it fights. The battle against the demon Revolte is one of the best looking things Madhouse has ever made. | और जब लड़ाई होती है, तो फिर लड़ाई होती है। demon Revolte के साथ वाली जंग, Madhouse के सबसे ख़ूबसूरत कामों में से एक है। | rising, excited | 1
+k8 | Season three is coming in October 2027. So you have just enough time to watch it all. | season three October दो हज़ार सत्ताईस में आएगा। यानी सब कुछ देखने के लिए, आपके पास बिल्कुल सही वक़्त है। | warm, encouraging | 1
+k5 | If you watch one anime from 2026, make it this one. | अगर दो हज़ार छब्बीस का सिर्फ़ एक anime देखना हो, तो यही देखना। | sure, final | 1.03
+== bonus
+q1 | And now, the bonus. You won't find this one on any ranking. Because we made it. | और अब, bonus। ये आपको किसी ranking में नहीं मिलेगा। क्योंकि इसे हमने ख़ुद बनाया है। | playful, then proud | 1.05
+q2 | A rich man goes live on the radio, and says nobody can touch him. Seconds later, he's dead. | एक अमीर आदमी radio पर live आता है, और कहता है, मुझे कोई छू भी नहीं सकता। कुछ ही second बाद, वो मर चुका होता है। | thriller, low, gripping | 1.05
+q3 | No poison. No weapon. Just one tiny click on the tape, that shouldn't be there. | न ज़हर। न कोई हथियार। बस tape पर एक छोटी सी click, जो वहाँ होनी ही नहीं चाहिए थी। | quiet, chilling | 1.03
+q4 | Eli Marsh is nineteen. He listens to dead people's voices for a living. And every tape in this case was signed out by one person. Him. | ईलाय मार्श उन्नीस साल का है। मरे हुए लोगों की आवाज़ें सुनना, यही उसका काम है। और इस case का हर एक tape एक ही इंसान ने निकाला था। ख़ुद उसने। | tense, a long pause before the last word | 1.03
+q5 | The Quiet Hour. An original anime, only on this channel. | The Quiet Hour। एक original anime, सिर्फ़ इसी channel पर। | title reveal, dramatic | 1.0
+== outro
+z1 | So, which one did we get wrong? Tell me in the comments. I'll see you in the next one. | तो बताओ, हमने कौन सी ranking ग़लत की? comment में लिख दो। मिलते हैं अगले video में। | friendly, light, smiling | 1.08

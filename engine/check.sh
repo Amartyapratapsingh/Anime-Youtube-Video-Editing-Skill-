@@ -10,7 +10,7 @@ def every(x):  # every piece of writing in show.py
     if isinstance(x, str): yield x
     elif isinstance(x, (list, tuple, dict)):
         for y in (x.values() if isinstance(x, dict) else x): yield from every(y)
-O = flat(" ".join(every([V.RANK, V.NEAR, V.STATS, V.SHORT, V.TITLE, V.OUTRO, V.BONUS])) + " BONUS SUBSCRIBED " + V.OWN_SIGNS)
+O = flat(" ".join(every([V.RANK, V.NEAR, V.STATS, V.SHORT, V.TITLE, V.OUTRO, V.BONUS, V.SCENES])) + " BONUS SUBSCRIBED ENGLISH DUB: YES ENGLISH DUB: NO " + V.OWN_SIGNS)
 for s in sys.argv[2:]:
     for l in open(f"work/chk/{sys.argv[1]}-{s}.tsv"):
         p = l.rstrip("\n").split("\t"); bad = [q for q in p[2].split(" / ") if (re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0900-\u097f]{2,}", q) or len(flat(q)) >= 4 and flat(q) not in O and not any(flat(q)[i:i + 5] in O for i in range(max(1, len(flat(q)) - 4))))]

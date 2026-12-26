@@ -18,6 +18,7 @@ RANK = [
     ("1", "witch", "WITCH HAT ATELIER", "NEW SERIES", "BUG FILMS  ·  13 episodes  ·  Crunchyroll", (255, 214, 110)),
 ]
 SHORT = dict(unseen="LOVE UNSEEN", polar="POLAR OPPOSITES", daemons="SHADOW REALM")  # long names, for the small corner label
+DUB = {}  # short name -> True or False: shows ENGLISH DUB: YES / NO on the name card
 NEAR = {  # "almost made it": line in script.txt -> the same facts
     "x2": ("", "jaadugar", "JAADUGAR", "A WITCH IN MONGOLIA", "Science SARU  ·  12 episodes  ·  Crunchyroll", (255, 150, 70)),
     "x3": ("", "smoking", "SMOKING BEHIND THE SUPERMARKET WITH YOU", "NEW SERIES", "Asahi Production  ·  12 episodes  ·  Crunchyroll", (255, 90, 90)),
@@ -36,10 +37,15 @@ TITLE = ("h5", "TOP 10 NEW ANIME", "OF 2026", 250)  # the only words in the hook
 OUTRO = ("WHICH ONE ARE YOU STARTING TONIGHT?", "TELL US IN THE COMMENTS")
 BONUS = dict(tag="OUR OWN ANIME", until="q5", click="q3")  # corner label until this line; click: a click sound after this line (it is part of the story)
 
+# ---- talking scenes: after these lines the narrator is quiet and the characters speak. src: trailer, a: second in it, d: length in quarter seconds.
+# Example: SCENES = dict(a2=dict(src="fool-2", a=31.5, d=6.0)). talkfind.py finds clean ones, scsheet.py shows them. The lines before and after are recorded as separate takes
+SCENES = {}
+
 # ---- the start: the best moments, whole scenes, no talking and no writing. (shot, seconds)
 OPEN = [
     ("daemons:99+1.1", 1.5), ("hero:22", 2.0), ("hero:26+.15", 1.0), ("daemons:71+.05", 1.0), ("hero:57", 1.25), ("fool:84", .75), ("witch:15", 1.25), ("daemons:41+.3", 2.0)]
 OPEN_BIG = 4  # which of them is the biggest moment, counted from 0: the music stops just before it
+OPEN_SOFT = False  # True: piano, harp and strings, for love stories. False: drums and low strings
 OPEN_SFX = []  # recorded sounds on exact moments: ("part of the file name", second, loudness, dict(speed=.8, d=1.2, high=500, low=900, pan=.2, rise=True)). Empty: made sounds on every cut
 
 # ---- which shots play under which spoken line

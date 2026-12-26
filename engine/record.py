@@ -64,7 +64,13 @@ def section(j):
         meta.write_text(json.dumps(out, ensure_ascii=False)); return lang, sc, out
     except Exception as e: return lang, sc, f"{type(e).__name__} {str(e)[:200]}"
 
-def parts(sc, L): return [("n", L[:1]), ("", L[1:])] if sc.isdigit() else [("", L)]  # the number is announced on its own, the rest is one take
+def parts(sc, L):
+    """The number is announced on its own. The rest is one take, or several when talking scenes stand between the lines."""
+    out = [("n", L[:1])] if sc.isdigit() else []; g = []
+    for x in L[len(out):]:
+        g.append(x)
+        if x["id"] in V.SCENES: out.append((" bcdefg"[sum(k != "n" for k, _ in out)].strip(), g)); g = []
+    return out + ([(" bcdefg"[sum(k != "n" for k, _ in out)].strip(), g)] if g else [])
 
 if __name__ == "__main__":
     langs = [a for a in sys.argv[1:] if a in V.LANGS]; S = script(); order = list(dict.fromkeys(x["sc"] for x in S)); only = [a for a in sys.argv[1:] if a in order]

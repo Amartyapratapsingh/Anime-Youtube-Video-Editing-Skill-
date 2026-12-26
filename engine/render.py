@@ -74,14 +74,35 @@ class Number:
         lift = 1 - u; ins = np.minimum(255, fr * (1 + .22 * lift) + 26 * lift)
         return (np.minimum(255, bg + s.col * ln) * (1 - m) + ins * m).astype(np.uint8)
 
+@lru_cache(None)
+def pill(w, h):
+    S = 4; im = Image.new("L", (w * S, h * S)); ImageDraw.Draw(im).rounded_rectangle((0, 0, w * S - 1, h * S - 1), h * S // 2, fill=255); return np.asarray(im.resize((w, h), Image.LANCZOS), np.float32)[..., None] / 255
+
+@lru_cache(None)
+def fits(words, k, sz, wide):
+    """The largest letter size, not above sz, at which the words are no wider than that."""
+    while size(text(words, k, sz))[0] > wide: sz -= 4
+    return sz
+
 def title(fr, t, a, b, r):
     """Name of the anime, rising out of a line at the bottom left and sinking back."""
     if not a <= t <= b + .5: return
-    v = out5(prog(t, a, .5)) * (1 - inout(prog(t, b, .4))); dim(fr, "title", v); _, _, name, second, facts, col = r; sz = 128 if len(name) < 25 else 104 if len(name) < 34 else 88
+    v = out5(prog(t, a, .5)) * (1 - inout(prog(t, b, .4))); dim(fr, "title", v); _, _, name, second, facts, col = r; sz = 128 if len(name) < 25 else 104 if len(name) < 34 else 88; sz = fits(name, "big", sz, 1640)
     T1, T2, T3 = text(name, "big", sz), text(second, "big", 66, col), text(facts, "low", 44, (236, 236, 240)); y3 = 940; y2 = y3 - 92; y1 = y2 - size(T1)[1] + 6
     for i, (x, y) in enumerate(((T1, y1), (T2, y2), (T3, y3))):
         p = out5(prog(t, a + .09 * i, .55)) * (1 - inout(prog(t, b + .05 * (2 - i), .3))); h = size(x)[1]; put(fr, x, 128, y + (1 - p) * h, min(1, p * 1.6), (y - 20, y + h + 22))
+    if r[1] in V.DUB: q = out5(prog(t, a + .3, .45)) * (1 - inout(prog(t, b, .3))); q > .02 and badge(fr, 128 + size(T3)[0] + 34, y3 - 4 + 24 * (1 - q), V.DUB[r[1]], q)
     h = (y3 + 58) - (y1 + 26); box(fr, 92, y1 + 26 + h * (1 - v), 9, h * v, col)
+
+def badge(fr, x, y, ok, v):
+    """ENGLISH DUB: YES in green, or NO in grey, next to the facts."""
+    T = text("ENGLISH DUB: " + ("YES" if ok else "NO"), "mid", 42, (12, 20, 14) if ok else (235, 235, 240), shadow=False); w, h = size(T); col = np.float32((110, 226, 120) if ok else (96, 92, 90)); m = pill(w + 48, 60) * v; y = int(y); x = int(x); R = fr[y:y + 60, x:x + w + 48]; R[:] = (R * (1 - m) + col * m).astype(np.uint8); put(fr, T, x + 24, y + 30 - h / 2 - 1, v)
+
+def subtitle(fr, t, a, q):
+    for s, e, words in q.get("sub", []):
+        if a + s <= t < a + e:
+            v = min(1, (t - a - s) / .08, (a + e - t) / .08); L = words.split("|")
+            for i, l in enumerate(L): T = text(l, "mid", 62); put(fr, T, 960 - size(T)[0] / 2, 985 - 66 * (len(L) - i), max(0, v))
 
 def tag(fr, t, a, end, n, name, col):
     v = out3(prog(t, a, .45)) * (1 - prog(t, end - .5, .2))
@@ -97,7 +118,7 @@ def wipe(fr, p, enter, col):
 def slam(fr, t, a, b, big, small, col=(255, 255, 255), sz=300, above=False):
     """Big words in the middle that land hard."""
     if not a <= t < b: return
-    p = out5(prog(t, a, .28)); o = 1 - prog(t, b - .16, .16); dim(fr, "centre", p * o); T1 = text(big, "big", sz, col); w, h = size(T1); y = 540 - h / 2 - (40 if small else 0); put(fr, T1, 960 - w / 2, y + 46 * (1 - p), p * o)
+    p = out5(prog(t, a, .28)); o = 1 - prog(t, b - .16, .16); dim(fr, "centre", p * o); T1 = text(big, "big", fits(big, "big", sz, 1720), col); w, h = size(T1); y = 540 - h / 2 - (40 if small else 0); put(fr, T1, 960 - w / 2, y + 46 * (1 - p), p * o)
     if small: T2 = text(small, "mid", 74, track=6); put(fr, T2, 960 - size(T2)[0] / 2, (y - 50 if above else y + h + 4) + 30 * (1 - out5(prog(t, a + .1, .3))), out5(prog(t, a + .1, .3)) * o)
 
 def stat(fr, t, a, b, big, small, col):
@@ -110,9 +131,6 @@ def rows(fr, t, a, b, items, head, col):
     for i, (n, v) in enumerate(items):
         p = out5(prog(t, a + .35 + i * .42, .35)) * o; y = 306 + i * 92; box(fr, 1190 + 60 * (1 - p), y + 84, 610, 2, (255, 255, 255), .25 * p); A, B = text(n, "mid", 50), text(v, "big", 58, col); put(fr, A, 1190 + 60 * (1 - p), y + 42 - size(A)[1] / 2, p); put(fr, B, 1800 - size(B)[0] + 60 * (1 - p), y + 42 - size(B)[1] / 2, p)
 
-@lru_cache(None)
-def pill(w, h):
-    S = 4; im = Image.new("L", (w * S, h * S)); ImageDraw.Draw(im).rounded_rectangle((0, 0, w * S - 1, h * S - 1), h * S // 2, fill=255); return np.asarray(im.resize((w, h), Image.LANCZOS), np.float32)[..., None] / 255
 def subscribe(fr, t, a, click, end):
     if t < a: return
     p = prog(t, a, .4); k = 1 + 2.4 * (p - 1) ** 3 + 1.4 * (p - 1) ** 2; o = 1 - prog(t, end - .6, .25); done = t >= click; k *= 1 - .07 * np.exp(-((t - click) / .07) ** 2); w, h = int(620 * max(.05, k)), int(140 * max(.05, k)); x, y = 960 - w // 2, 820 - h // 2
@@ -149,9 +167,10 @@ def section(lang, sc):
             t = i / FPS; fr = film.next().copy()
             if num: fr = num.draw(fr, t, z0)
             if r:
-                gone = at[L[2]] - .15 if L[2] in V.STATS else end[L[1]] + 2.0; title(fr, t, z0 + .35, gone, r); tag(fr, t, gone + .5, dur, r[0], V.SHORT.get(r[1], r[2]), r[5])
+                gone = at[L[2]] - .15 if L[2] in V.STATS else s["talk"][0][0] - .45 if s["talk"] else end[L[1]] + 2.0; title(fr, t, z0 + .35, gone, r); tag(fr, t, gone + .5, dur, r[0], V.SHORT.get(r[1], r[2]), r[5])
             for k, q in V.STATS.items():
                 if k in at: (rows if isinstance(q[0], list) else stat)(fr, t, at[k] + q[2], end[k] + q[3], q[0], q[1], (r or V.RANK[-1])[5])
+            for a, _, q in s.get("talk", []): subtitle(fr, t, a, q)
             if sc == "extra": [title(fr, t, at[k] + .05, end[k] - .15, v) for k, v in V.NEAR.items()]
             if sc == "bonus": tag(fr, t, 3.2, at[V.BONUS["until"]], "BONUS", V.BONUS["tag"], mine)
             if sc == "hook":

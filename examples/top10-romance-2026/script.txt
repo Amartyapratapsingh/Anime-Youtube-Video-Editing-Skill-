@@ -1,0 +1,115 @@
+# id | English | Hindi     == starts a section. The first line of a numbered section is the rank call, the second is the title. A talking scene follows the lines listed in show.SCENES.
+== hook
+h1 | This year, anime gave us a blind girl who wants to set off fireworks, a guy with one hundred girlfriends, and a love story that starts with a cigarette. | इस साल anime ने हमें दी, एक लड़की जो देख नहीं सकती, पर आतिशबाज़ी करना चाहती है। एक लड़का, जिसकी सौ girlfriends हैं। और एक love story, जो एक cigarette से शुरू होती है।
+h2 | So I took the romance anime of 2026, and I ranked them. Not by my mood. By the scores, and by the fans' own votes. | तो मैंने दो हज़ार छब्बीस के romance anime लिए, और उनकी ranking बना दी। अपने mood से नहीं। Scores से, और fans के votes से।
+h3 | And for every single one, you'll see what kind of romance it is, where to watch it, and if it's dubbed in English. | और हर एक के साथ आपको दिखेगा, कि वो किस तरह का romance है, कहाँ देखना है, और English dub है या नहीं।
+h4 | One of them is a hundred years in the past. One of them needs a whole box of tissues. And number one? They're already a couple in the first episode! | एक कहानी सौ साल पुराने ज़माने की है। एक के लिए आपको tissue का पूरा डिब्बा चाहिए। और number one? उसमें तो पहले ही episode में दोनों couple बन जाते हैं!
+h5 | These are the ten best romance anime of 2026. And stay for the bonus, because that one is ours. Let's go! | ये हैं दो हज़ार छब्बीस के दस सबसे अच्छे romance anime। और bonus तक रुकना, क्योंकि वो हमारा अपना है। चलो शुरू करते हैं!
+== 10
+t0 | Number ten. | Number ten.
+t1 | Tamon's B-Side. | Tamon's B-Side।
+t2 | He's the hottest idol in Japan. Right up until he gets home. | ये Japan का सबसे hot idol है। बस, घर पहुँचने तक।
+t3 | Utage is a high school girl who cleans houses after school, and she is Tamon's biggest fan on the planet. Then one day, she gets a new client. It's him. | ऊतागे एक high school की लड़की है, जो school के बाद घरों में काम करती है। और वो तामोन की दुनिया की सबसे बड़ी fan है। फिर एक दिन उसे नया client मिलता है। वो तामोन ही है।
+t4 | And off stage, the man of her dreams is a gloomy, nervous mess with zero friends. | और stage के बाहर, उसके सपनों का राजकुमार, एक उदास, घबराया हुआ लड़का है, जिसका एक भी दोस्त नहीं है।
+t5 | So now she has two jobs. Clean his kitchen, and convince him that he's worth cheering for. | तो अब उसके दो काम हैं। उसका kitchen साफ़ करना, और उसे यक़ीन दिलाना, कि वो सच में अच्छा है।
+t6 | My honest opinion? I came for the romance, and I stayed for the comedy. She loves the idol. Then she starts to love the real guy. And she has no idea what to do about it. | मेरी सच्ची राय? मैं romance के लिए आया था, और comedy के लिए रुक गया। पहले वो idol से प्यार करती है। फिर असली लड़के से होने लगता है। और उसे समझ नहीं आता, कि अब करे क्या।
+t7 | Fans voted it the second best romance of the winter, and season two is already announced. So if a singer has ever ruined your life, this one's for you. | Fans ने इसे winter का दूसरा सबसे अच्छा romance चुना, और season two भी announce हो चुका है। तो अगर किसी singer ने कभी आपकी ज़िंदगी बर्बाद की है, तो ये आपके लिए है।
+== 9
+b0 | Number nine. | Number nine.
+b1 | Botan Kamiina Fully Blossoms When Drunk. | Botan Kamiina Fully Blossoms When Drunk।
+b2 | Yes, that's the real title. And yes, it's beautiful. | हाँ, यही असली नाम है। और हाँ, ये बहुत ख़ूबसूरत है।
+b3 | Botan just started university, and she's never had a drink in her life. Then she meets Ibuki, the quiet leader of her dorm, enjoying a glass all alone, because she's too shy to drink in front of people. | बोतान ने अभी university शुरू की है, और उसने ज़िंदगी में कभी drink नहीं की। फिर उसे मिलती है इबुकी, उसके hostel की चुपचाप सी leader, जो अकेले बैठकर पी रही है, क्योंकि लोगों के सामने पीने में उसे शर्म आती है।
+b4 | So they start drinking together. One new bottle, one more evening, one step closer. | तो दोनों साथ में पीने लगती हैं। एक नई bottle, एक और शाम, एक और क़दम क़रीब।
+b5 | Nothing explodes. Nobody runs through an airport. It's two women, slowly falling for each other over a good drink, and every night in this show looks like a painting. | इसमें कोई धमाका नहीं होता। कोई airport पर नहीं भागता। बस दो लड़कियाँ हैं, जो धीरे-धीरे एक-दूसरे के क़रीब आती हैं। और इस show की हर रात एक painting जैसी लगती है।
+b6 | It's the calmest anime on this list. Watch it late, with the lights down low. There's no English dub, but honestly, the voices are so soft that you won't want one. | ये इस list का सबसे शांत anime है। इसे देर रात देखना, lights कम करके। English dub नहीं है, लेकिन सच कहूँ, आवाज़ें इतनी प्यारी हैं, कि आपको चाहिए भी नहीं।
+== 8
+c0 | Number eight. | Number eight.
+c1 | The 100 Girlfriends Who Really, Really, Really, Really, Really Love You. | The 100 Girlfriends Who Really, Really, Really, Really, Really Love You।
+c2 | I counted. That's five reallys. | मैंने गिना है। पूरे पाँच बार really।
+c3 | Rentaro got rejected by a hundred girls in a row. So he prays to the God of Love, and it turns out there was a mistake in the paperwork. He doesn't have one soulmate. He has a hundred. | रेंतारो को लगातार सौ लड़कियों ने मना कर दिया। तो वो प्यार के भगवान के पास जाता है, और पता चलता है, कि काग़ज़ी काम में गड़बड़ हो गई थी। उसकी एक soulmate नहीं है। पूरी सौ हैं।
+c4 | And if he turns even one of them down, she dies. So he does the only decent thing. He dates all of them. | और अगर उसने एक को भी मना किया, तो वो मर जाएगी। तो वो वही करता है, जो एक अच्छा इंसान करेगा। सबको date करता है।
+c5 | It sounds like trash. I was ready for trash. But this guy might be the best boyfriend in anime. Every girl gets his whole heart, and nobody ever comes second. | सुनने में बकवास लगता है। मैं भी बकवास के लिए तैयार था। लेकिन ये लड़का शायद anime का सबसे अच्छा boyfriend है। हर लड़की को पूरा प्यार मिलता है, और कोई भी second नहीं आती।
+c6 | It even has a Guinness World Record, for the longest speech in anime. Seven thousand, four hundred and fifty-three words! | इसके नाम तो Guinness World Record भी है, anime की सबसे लंबी speech का। सात हज़ार, चार सौ तिरपन शब्द!
+c7 | Season three came out this summer, and it's completely out of control. Start with season one, and leave your brain at the door. | Season three इसी summer में आया है, और पूरी तरह पागल है। Season one से शुरू करना, और दिमाग़ दरवाज़े पर छोड़ देना।
+== 7
+d0 | Number seven. | Number seven.
+d1 | I Made Friends with the Second Prettiest Girl in My Class. | I Made Friends with the Second Prettiest Girl in My Class।
+d2 | Very long title. Very soft heart. | नाम बहुत लंबा। दिल बहुत नरम।
+d3 | Maki doesn't have a single friend. He goes home, and he watches scary movies, alone. And then Umi finds out. And Umi loves scary movies too. | माकी का एक भी दोस्त नहीं है। वो घर जाता है, और अकेले डरावनी movies देखता है। फिर ये बात ऊमी को पता चलती है। और ऊमी को भी डरावनी movies बहुत पसंद हैं।
+d4 | The problem is, Umi is popular. Everyone calls her the second prettiest girl in class. Right behind her own best friend. | दिक़्क़त ये है, कि ऊमी बहुत popular है। सब उसे class की दूसरी सबसे सुंदर लड़की कहते हैं। पहली है, उसकी अपनी best friend।
+d5 | So she starts coming over after school. Just as friends. Sure. | तो वो school के बाद उसके घर आने लगती है। सिर्फ़ दोस्त की तरह। हाँ, बिल्कुल।
+d6 | And that name is what got me. Second prettiest. Imagine hearing that every day. And then this quiet guy comes along, and for him, she was never second. | और मुझे तो इस नाम ने ही पकड़ लिया। दूसरी सबसे सुंदर। सोचो, रोज़ यही सुनना पड़े। और फिर ये चुपचाप सा लड़का आता है, जिसके लिए वो कभी दूसरी थी ही नहीं।
+d7 | Fans voted it the best romance of the whole spring. It even beat a show that's still coming up on this list. | Fans ने इसे पूरे spring का सबसे अच्छा romance चुना। इसने तो उस show को भी हराया, जो इसी list में आगे आने वाला है।
+== 6
+e0 | Number six. | Number six.
+e1 | Blue Box, season two. | Blue Box, season two।
+e2 | He gets up early every day to play badminton. That's a lie. He gets up early for her. | ये रोज़ सुबह जल्दी उठता है, badminton खेलने के लिए। झूठ। वो उसके लिए उठता है।
+e3 | Taiki plays badminton. Chinatsu is the star of the basketball team, and she's a year above him. Every morning they train in the same gym, and he's too shy to say a word. | ताइकी badminton खेलता है। चिनात्सु basketball team की star है, और उससे एक साल senior है। रोज़ सुबह दोनों एक ही gym में practice करते हैं, और वो शर्म के मारे कुछ बोल नहीं पाता।
+e4 | Then her parents move abroad. And she moves in. With his family! | फिर उसके माँ-बाप विदेश चले जाते हैं। और वो रहने आ जाती है। उसी के घर में!
+e5 | It could have been so cheap. It isn't. She wants to go to nationals. He wants to be good enough to stand next to her. So they both keep training, and that's the love story. | ये बहुत सस्ता हो सकता था। पर नहीं है। उसे nationals जाना है। और इसे इतना अच्छा बनना है, कि उसके बग़ल में खड़ा हो सके। तो दोनों मेहनत करते रहते हैं, और वही इनकी love story है।
+e6 | The manga has over ten million copies out there, and this season, Chinatsu finally gets a lot more of the story. | इस manga की एक करोड़ से ज़्यादा copies हैं, और इस season में चिनात्सु को आख़िरकार कहानी में बहुत ज़्यादा जगह मिली है।
+e7 | The last episode lands on December twenty-seventh. So start now, and there's nothing left to wait for. | आख़िरी episode सत्ताईस December को आ रहा है। तो अभी शुरू करो, और कोई इंतज़ार बाक़ी नहीं।
+== 5
+f0 | Number five. | Number five.
+f1 | Love Through a Prism. | Love Through a Prism।
+f2 | London, more than a hundred years ago. Paint, rain, and one very rude boy. | London, सौ साल से भी पहले। Paint, बारिश, और एक बहुत बदतमीज़ लड़का।
+f3 | Lili comes all the way from Japan to become a painter. And her parents gave her six months. Be the best in the school, or come home. | लिली painter बनने के लिए Japan से इतनी दूर आती है। और उसके माँ-बाप ने उसे छह महीने दिए हैं। School में सबसे आगे निकलो, या घर लौट आओ।
+f4 | There's just one problem. The best in the school is Kit Church. He's noble, he's cold, and the only thing he cares about is art. | बस एक मुश्किल है। School में सबसे आगे है Kit Church। बड़े घराने का है, रूखा है, और उसे सिर्फ़ art से मतलब है।
+f5 | So they start as rivals. And you know exactly where this is going, and you will still scream when it gets there. | तो शुरुआत होती है rivals से। आपको पता है ये कहाँ जाएगा, और फिर भी जब वहाँ पहुँचेगा, तो आप चिल्लाओगे।
+f6 | It's from Yoko Kamio, who made Boys Over Flowers. So she knows how to write a rich boy with a terrible personality. | इसे Yoko Kamio ने लिखा है, जिन्होंने Boys Over Flowers बनाया था। तो अमीर और बदतमीज़ लड़का लिखना, उन्हें अच्छे से आता है।
+f7 | And here's what makes me mad. It has one of the best scores on this list, and almost the smallest audience. Twenty episodes, all out, all on Netflix. Go! | और मुझे ग़ुस्सा इस बात पर आता है। इसका score इस list के सबसे अच्छे scores में है, और देखने वाले लगभग सबसे कम। बीस episode, सारे आ चुके हैं, सारे Netflix पर। जाओ, देखो!
+== 4
+g0 | Number four. | Number four.
+g1 | Smoking Behind the Supermarket with You. | Smoking Behind the Supermarket with You।
+g2 | He's forty-five, he's exhausted, and I would do anything for this man. | ये पैंतालीस का है, बहुत थका हुआ है, और मैं इस आदमी के लिए कुछ भी कर सकता हूँ।
+g3 | Sasaki works way too much. The one good thing in his day is Yamada, the cashier with the sweet smile. Then one night he gets there late, and she's gone. | सासाकी बहुत ज़्यादा काम करता है। उसके दिन की एक ही अच्छी चीज़ है, यामादा, मीठी सी smile वाली cashier। फिर एक रात वो देर से पहुँचता है, और वो जा चुकी है।
+g4 | But behind the shop, there's a cool girl with piercings, and she lets him smoke with her. And he has no idea that it's the same girl! | लेकिन दुकान के पीछे एक cool सी लड़की है, piercings वाली, और वो उसे अपने साथ smoke करने देती है। और उसे पता ही नहीं, कि ये वही लड़की है!
+g5 | She knows. You know. He does not know. And it never stops being funny. | उसे पता है। आपको पता है। बस इसको नहीं पता। और ये मज़ाक़ कभी पुराना नहीं होता।
+g6 | But what really gets me is how gentle it is. Two tired people, a few minutes of talking, and somehow the whole day was worth it. | लेकिन जो चीज़ दिल को छूती है, वो है इसकी नरमी। दो थके हुए लोग, कुछ मिनट की बातें, और लगता है जैसे पूरा दिन सफल हो गया।
+g7 | More people watched this than anything else on this list. And please, don't start smoking. Just find someone who waits for you like that. | इस list में सबसे ज़्यादा लोगों ने इसी को देखा है। और please, smoking शुरू मत करना। बस कोई ऐसा ढूँढ लो, जो आपका ऐसे इंतज़ार करे।
+== extra
+x1 | Before the top three, four more that you shouldn't miss. | Top three से पहले, चार और, जो आपको miss नहीं करने चाहिए।
+x2 | Go For It, Nakamura-kun. He has a huge crush on a boy in his class, and every single plan to talk to him goes wrong. | Go For It, Nakamura-kun। उसे अपनी class के एक लड़के पर बहुत बड़ा crush है, और उससे बात करने का हर plan fail हो जाता है।
+x3 | Firefly Wedding. An assassin comes to kill her, so she asks him to marry her. And he takes it very, very seriously. | Firefly Wedding। एक क़ातिल उसे मारने आता है, तो वो उससे शादी की बात कर देती है। और वो इसे बहुत, बहुत serious ले लेता है।
+x4 | Hello, I am a Witch and my Crush Wants me to Make a Love Potion. That's the title, that's the plot, and that poor girl's heart. | Hello, I am a Witch and my Crush Wants me to Make a Love Potion। यही नाम है, यही कहानी है, और उस बेचारी का दिल।
+x5 | And The Klutzy Class Monitor and the Girl with the Short Skirt. He loves the rules. She breaks every one of them. You see the problem. | और The Klutzy Class Monitor and the Girl with the Short Skirt। उसे rules से प्यार है। और ये सारे rules तोड़ती है। दिक़्क़त समझ गए ना।
+== 3
+i0 | Number three. | Number three.
+i1 | Love Unseen Beneath the Clear Night Sky. | Love Unseen Beneath the Clear Night Sky।
+i2 | Get the tissues. I'm not joking. | Tissue ले आओ। मैं मज़ाक़ नहीं कर रहा।
+i3 | Kakeru is at university, and he keeps everybody away. Then he meets Koharu. She's bright, she's brave, she says exactly what she wants. And she's blind. | काकेरू university में है, और सबसे दूर-दूर रहता है। फिर वो कोहारू से मिलता है। वो ख़ुशमिज़ाज है, हिम्मत वाली है, जो चाहिए वो साफ़ बोलती है। और वो देख नहीं सकती।
+i4 | And her dream is to set off fireworks. Fireworks! The one thing she will never get to see. | और उसका सपना है, आतिशबाज़ी करना। आतिशबाज़ी! वही चीज़, जिसे वो कभी देख नहीं पाएगी।
+i5 | He could have asked, what's the point? Instead, he goes looking for a way to make it happen. And that's when I knew this show was going to hurt me. | वो पूछ सकता था, इसका फ़ायदा क्या? लेकिन वो रास्ता ढूँढने निकल पड़ता है। और तभी मुझे समझ आ गया, कि ये show मुझे रुलाने वाला है।
+i6 | It never asks you to pity her. She's the brave one. He's the one who has to catch up. | ये कभी नहीं कहता, कि उस पर तरस खाओ। बहादुर तो वो है। लड़के को ही उस तक पहुँचना है।
+i7 | It won the fans' vote for the best romance of the summer, with almost thirty percent. No other show on this list got that much, in any season. | इसने summer के best romance का fan vote जीता, लगभग तीस percent के साथ। इस list के किसी और show को, किसी भी season में, इतने votes नहीं मिले।
+i8 | Twelve episodes. No English dub, so you'll be reading subtitles with tears in your eyes. Good luck. | बारह episode। English dub नहीं है, तो आँसुओं के साथ subtitles पढ़ने पड़ेंगे। Good luck।
+== 2
+k0 | Number two. | Number two.
+k1 | The Ramparts of Ice. | The Ramparts of Ice।
+k2 | Everybody thinks she's cold. She's just scared. | सबको लगता है वो रूखी है। वो बस डरी हुई है।
+k3 | Koyuki built a wall around herself. And the anime really draws it. Walls of ice, going up, every time somebody gets too close. | कोयुकी ने अपने चारों तरफ़ एक दीवार बना ली है। और anime उसे सच में दिखाता है। बर्फ़ की दीवारें, जो हर बार उठ जाती हैं, जब कोई ज़्यादा पास आता है।
+k4 | And then there's Minato, who has never heard of personal space. He just walks up, and starts knocking. | और फिर आता है मिनातो, जिसने personal space का नाम भी नहीं सुना। वो सीधा चला आता है, और दीवार खटखटाने लगता है।
+k5 | Add his gentle friend, and her best friend, and now you have four people who all feel something, and nobody dares to say it. | उसमें जोड़ो एक नरम दिल दोस्त, और उसकी best friend, और अब हैं चार लोग, जो सब कुछ महसूस करते हैं, पर बोलने की हिम्मत किसी में नहीं।
+k6 | What I love is that nobody in this show is stupid. They hurt each other, and then they actually try to fix it. Like real people. | मुझे सबसे अच्छा ये लगता है, कि इसमें कोई बेवक़ूफ़ नहीं है। एक-दूसरे का दिल दुखाते हैं, और फिर सच में उसे ठीक करने की कोशिश करते हैं। असली लोगों की तरह।
+k7 | Both seasons came out this year, and the last episode dropped on Christmas Eve. Oh, and it was written by Kocha Agasawa. Remember that name for about one more minute. | दोनों season इसी साल आए, और आख़िरी episode Christmas से एक दिन पहले आया। और हाँ, इसे Kocha Agasawa ने लिखा है। ये नाम बस एक minute और याद रखना।
+== sub
+s1 | Quick one before number one. If this list gave you even one new show to watch, hit subscribe. It's free, and it makes my whole week. | Number one से पहले, एक छोटी सी बात। अगर इस list से आपको एक भी नया show मिला है, तो subscribe कर दो। Free है, और मेरा पूरा हफ़्ता बन जाएगा।
+== 1
+m0 | Number one. | Number one.
+m1 | You and I Are Polar Opposites. | You and I Are Polar Opposites।
+m2 | Same writer. Kocha Agasawa made the two best romance anime of the year. | वही writer। साल के दोनों सबसे अच्छे romance anime, Kocha Agasawa के हैं।
+m3 | Suzuki is loud, she's fun, and she worries all day about what people think. Tani is quiet, and he says exactly what he means. And she is so in love with him that she can't act normal. | सुज़ुकी शोर मचाती है, मज़ेदार है, और दिन भर सोचती है कि लोग क्या कहेंगे। तानी चुप रहता है, और जो सोचता है, वही बोलता है। और वो उससे इतना प्यार करती है, कि normal रह ही नहीं पाती।
+m4 | Now, a normal romance would give you twelve episodes of blushing. This one gets the big moment done in episode one! | अब कोई आम romance होता, तो बारह episode तक शर्माना चलता। इसने वो बड़ा moment, पहले ही episode में कर दिया!
+m5 | And then it asks the question that other love stories are too scared to ask. Okay. You said yes. Now what? | और फिर ये वो सवाल पूछता है, जिससे बाक़ी love stories डरती हैं। ठीक है। हाँ हो गई। अब आगे क्या?
+m6 | The first hug. The first date. The first time nobody else is home, and suddenly neither of you knows where to look. | पहला hug। पहली date। पहली बार जब घर पर कोई और नहीं है, और अचानक दोनों को समझ नहीं आता, कि देखें कहाँ।
+m7 | Nothing huge happens. And I was smiling at my screen like an idiot the whole time. | कुछ बहुत बड़ा नहीं होता। और मैं पूरे time, screen को देखकर पागलों की तरह मुस्कुरा रहा था।
+m8 | I checked four rankings for this video. Two for the scores, one for the viewers, one for the fan vote. This is the only show in the top two of every single one. | इस video के लिए मैंने चार rankings देखीं। दो scores की, एक viewers की, और एक fan vote की। ये अकेला show है, जो चारों में top two में है।
+m9 | Two seasons, and yes, there's an English dub. So if you only watch one love story from this year, please, make it this one. | दो season, और हाँ, English dub भी है। तो अगर इस साल की सिर्फ़ एक love story देखनी है, तो please, यही देखना।
+== bonus
+q1 | And now, the bonus. It's not a romance. It's a mystery, and you won't find it on any list, because we made it. | और अब, bonus। ये romance नहीं है। ये एक mystery है, और ये आपको किसी list में नहीं मिलेगी, क्योंकि इसे हमने बनाया है।
+q2 | There's a killer in this city who never touches anybody. A rich man dies live on the radio, with sixty thousand people listening. | इस शहर में एक क़ातिल है, जो कभी किसी को छूता नहीं। एक अमीर आदमी radio पर live मर जाता है, और साठ हज़ार लोग सुन रहे होते हैं।
+q3 | The only clue is on the tape. One second before his heart stops, there's a click. | एक ही सुराग़ है, tape पर। उसका दिल रुकने से एक second पहले, एक click सुनाई देता है।
+q4 | Eli Marsh works nights in the police archive, and he hears things nobody else can hear. And the deeper he digs, the more it all points back to him. | ईलाय मार्श रात को police archive में काम करता है, और वो ऐसी चीज़ें सुन लेता है, जो कोई और नहीं सुन सकता। और वो जितना गहरा जाता है, सब कुछ उतना ही उसी की तरफ़ इशारा करता है।
+q5 | The Quiet Hour. An original anime, only on this channel. | The Quiet Hour। एक original anime, सिर्फ़ इसी channel पर।
+== outro
+z1 | So, who is your favorite couple of the year? Tell me in the comments. And if I missed yours, be nice about it! I'll see you in the next one. | तो, इस साल का आपका favourite couple कौन सा है? Comments में बताओ। और अगर आपका वाला छूट गया, तो थोड़ा प्यार से बोलना! मिलते हैं अगले video में।

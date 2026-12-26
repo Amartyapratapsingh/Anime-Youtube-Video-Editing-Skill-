@@ -15,6 +15,10 @@
 
 **Check for every show:** studio, number of episodes, where to watch, whether it is finished, writer. These go on screen, so each needs a source. Put the date of the numbers in the description.
 
+**English dub.** Season line-up posts only say what is dubbed at the start; many dubs come weeks later. So search each show by name, and look for named English actors (Anime News Network, Crunchyroll news). No actors listed anywhere: write NO.
+
+**Genre votes.** Anime Corner publishes "Best Romance", "Best Comedy" and so on for each season, with percentages.
+
 **Trailers.** Take official ones from the studio, publisher or streaming channel, 3-6 per show: about 90 seconds of clean shots are needed for a 40-second section in two languages. Title-free openings ("creditless", "NCOP") are the best source: long, beautiful, no writing. `trailers.txt` holds `show-1=YouTubeID`.
 
 If YouTube answers "Sign in to confirm you're not a bot", stop and tell the owner. Do not use their browser login or cookies unless they say yes. Trailers already on disk, or files they download themselves (put them in `trailers/` as `show-7.mp4`), work just as well.
